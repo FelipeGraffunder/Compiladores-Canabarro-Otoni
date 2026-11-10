@@ -1,0 +1,14 @@
+int x = 1;
+int soma(int p) {
+    int total = x + p;
+    {
+        int x = p;
+        {
+            int ajuste = x;
+            total = total + ajuste;
+        }
+        total = total + x;
+    }
+    return total + x;
+}
+x = soma(x);

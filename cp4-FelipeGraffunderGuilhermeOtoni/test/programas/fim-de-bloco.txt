@@ -1,0 +1,7 @@
+int a;
+{
+    int a;
+    int temporaria = a;
+    a = temporaria;
+}
+a = temporaria;
