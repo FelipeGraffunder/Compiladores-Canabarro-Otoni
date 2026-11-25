@@ -1,0 +1,7 @@
+linha 1: 'errado' devolve int, mas 'return' dá bool
+linha 2: função 'parcial' pode terminar sem 'return'
+linha 4: 'return' de 'falta' exige valor int
+linha 5: procedimento 'indevido' não devolve valor
+linha 6: função 'soLaco' pode terminar sem 'return'
+linha 7: função 'externa' pode terminar sem 'return'
+linha 10: 'return' fora de função ou procedimento

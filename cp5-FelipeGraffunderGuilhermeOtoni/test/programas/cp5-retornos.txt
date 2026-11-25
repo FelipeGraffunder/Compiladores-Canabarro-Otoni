@@ -1,0 +1,10 @@
+int errado() { return true; }
+int parcial(bool b) { if (b) { return 1; } }
+int ambos(bool b) { if (b) { return 1; } else { return 2; } }
+int falta() { return; }
+void indevido() { return 1; }
+int soLaco() { while (true) { return 1; } }
+int externa() {
+    int interna() { return 1; }
+}
+return;

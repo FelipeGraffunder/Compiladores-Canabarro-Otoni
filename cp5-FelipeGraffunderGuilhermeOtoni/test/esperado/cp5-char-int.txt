@@ -1,0 +1,4 @@
+linha 3: tipos incompatíveis em '+': char e int
+linha 4: atribuição a 'naoCabe': esperado char, veio int
+linha 5: atribuição a 'codigo': esperado int, veio char
+linha 6: tipos incompatíveis em '==': char e int

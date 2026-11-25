@@ -1,0 +1,7 @@
+linha 3: tipos incompatíveis em '+': bool e int
+linha 4: condição de 'if' deve ser bool, mas é int
+linha 5: condição de 'while' deve ser bool, mas é int
+linha 8: aviso: 'x' pode estar sem valor
+linha 14: aviso: 'z' pode estar sem valor
+linha 18: 'read' não lê valores do tipo bool
+linha 19: 'ausente' não declarado

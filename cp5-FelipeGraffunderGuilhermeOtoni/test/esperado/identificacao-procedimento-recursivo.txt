@@ -1,0 +1,6 @@
+linha 2: n -> n@1 (PARAM, nível 1)
+linha 3: n -> n@1 (PARAM, nível 1)
+linha 4: desce -> desce@1 (PROC, nível 0)
+linha 4: n -> n@1 (PARAM, nível 1)
+linha 5: n -> n@1 (PARAM, nível 1)
+linha 11: desce -> desce@1 (PROC, nível 0)

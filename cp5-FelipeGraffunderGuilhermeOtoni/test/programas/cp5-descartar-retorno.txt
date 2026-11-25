@@ -1,0 +1,4 @@
+int dobro(int n) { return n * 2; }
+void mostra(string s) { print(s); return; }
+dobro(2);
+mostra("ok");

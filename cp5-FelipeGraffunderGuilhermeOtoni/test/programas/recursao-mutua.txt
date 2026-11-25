@@ -1,0 +1,6 @@
+int par(int n) {
+    return impar(n);
+}
+int impar(int n) {
+    return par(n);
+}

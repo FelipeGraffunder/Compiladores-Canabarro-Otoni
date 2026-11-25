@@ -1,0 +1,7 @@
+char c = 'a';
+int n = 1;
+int soma = c + n;
+char naoCabe = 300;
+int codigo = c;
+bool igual = c == n;
+bool ordem = c < 'z';

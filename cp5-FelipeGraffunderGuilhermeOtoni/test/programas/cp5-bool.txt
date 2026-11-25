@@ -1,0 +1,19 @@
+int n = 1;
+bool b = true;
+int soma = b + n;
+if (n) { print(n); }
+while (n) { n = n - 1; }
+int x;
+if (b) { x = 1; }
+print(x);
+int y;
+if (b) { y = 1; } else { y = 2; }
+print(y);
+int z;
+while (b) { z = 1; }
+print(z);
+int lido;
+read(lido);
+print(lido);
+read(b);
+int copia = ausente + 1;

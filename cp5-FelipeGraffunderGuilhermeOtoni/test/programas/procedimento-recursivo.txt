@@ -1,0 +1,11 @@
+void desce(int n) {
+    if (n > 0) {
+        while (-n < 0) {
+            desce(n - 1);
+            n = 0;
+        }
+    } else {
+        return;
+    }
+}
+desce(2);

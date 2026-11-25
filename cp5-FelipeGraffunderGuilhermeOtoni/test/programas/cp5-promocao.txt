@@ -1,0 +1,7 @@
+double amplia(int n) { return n; }
+double d = 1;
+d = 2;
+d = amplia(3) + 4;
+bool igual = 1 == 1.0;
+bool ordem = 1 < 2.0;
+int estreito = d;

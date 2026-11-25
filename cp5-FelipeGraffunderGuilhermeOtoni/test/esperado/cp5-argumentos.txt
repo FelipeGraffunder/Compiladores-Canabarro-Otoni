@@ -1,0 +1,8 @@
+linha 4: 'soma' espera 2 argumento(s), recebeu 1
+linha 5: argumento 1 de 'soma': esperado double, veio string
+linha 6: 'mostra' é procedimento e não devolve valor
+linha 8: 'n' não é função (é int)
+linha 9: argumento 1 de 'mostra': esperado string, veio int
+linha 10: 'read' exige variável ou parâmetro como alvo, veio int
+linha 11: 'read' exige variável ou parâmetro como alvo, veio bool
+linha 12: 'print' espera 1 argumento(s), recebeu 0

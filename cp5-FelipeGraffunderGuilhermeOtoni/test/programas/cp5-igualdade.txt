@@ -1,0 +1,8 @@
+bool numerica = 1 == 1.0;
+bool inteiros = 1 != 2;
+bool logica = true == false;
+bool chars = 'a' != 'b';
+bool textos = "a" == "b";
+bool misturada = true == 1;
+bool charNumero = 'a' != 97;
+bool textoNumero = "1" == 1;
