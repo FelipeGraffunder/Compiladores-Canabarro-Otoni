@@ -1,0 +1,35 @@
+int inteiro = 4;
+double real = 2.5;
+bool ok = true;
+char letra = 'a';
+string texto = "ola";
+int entrada;
+read(entrada);
+print(texto);
+int fat(int n) {
+    if (n <= 1) { return 1; }
+    return n * fat(n - 1);
+}
+int externa(int x) {
+    int ajuste = 2;
+    int interna(int y) { return x + ajuste + y; }
+    void mostra() { print(x); return; }
+    mostra();
+    return interna(3);
+}
+while (inteiro > 0 && ok) {
+    inteiro = inteiro - 1;
+    if (inteiro == 2) { ok = false; } else { print(inteiro); }
+}
+real = real + entrada;
+letra = 'z';
+texto = "fim";
+bool compara = letra >= 'a' && texto != "";
+inteiro = fat(4) + externa(1);
+print(real);
+print(letra);
+print(compara);
+double entradaReal;
+read(entradaReal);
+char entradaChar;
+read(entradaChar);

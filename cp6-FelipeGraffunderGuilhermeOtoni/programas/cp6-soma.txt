@@ -1,0 +1,8 @@
+int primeiro = 17;
+int segundo = 25;
+
+void main() {
+    int soma = primeiro + segundo;
+    print(soma);
+    return;
+}

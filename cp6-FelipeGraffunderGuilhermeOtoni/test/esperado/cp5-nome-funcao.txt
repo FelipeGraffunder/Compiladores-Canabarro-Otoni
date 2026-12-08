@@ -1,0 +1,3 @@
+linha 2: nome de função 'f' exige parênteses
+linha 3: 'f' é rotina: não pode receber valor
+linha 5: nome de função 'p' exige parênteses

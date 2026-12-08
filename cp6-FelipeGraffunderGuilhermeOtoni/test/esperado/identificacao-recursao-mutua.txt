@@ -1,0 +1,5 @@
+linha 2: impar -> ?
+linha 2: n -> n@1 (PARAM, nível 1)
+linha 5: par -> par@1 (FUNC, nível 0)
+linha 5: n -> n@4 (PARAM, nível 1)
+linha 2: 'impar' não declarado

@@ -1,0 +1,7 @@
+linha 1: a -> a@1 (VAR, nível 0)
+linha 3: a -> a@1 (VAR, nível 0)
+linha 4: b -> ?
+linha 4: a -> a@1 (VAR, nível 0)
+linha 7: b -> b@6 (VAR, nível 1)
+linha 7: a -> a@5 (VAR, nível 1)
+linha 4: 'b' não declarado

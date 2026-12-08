@@ -1,0 +1,7 @@
+string a = "a";
+string b = "b";
+bool igual = a == b;
+bool diferente = a != b;
+bool ordem = a < b;
+string unida = a + b;
+read(a);

@@ -1,0 +1,6 @@
+linha 4: a -> a@3 (VAR, nível 1)
+linha 5: a -> a@3 (VAR, nível 1)
+linha 5: temporaria -> temporaria@4 (VAR, nível 1)
+linha 7: a -> a@1 (VAR, nível 0)
+linha 7: temporaria -> ?
+linha 7: 'temporaria' não declarado

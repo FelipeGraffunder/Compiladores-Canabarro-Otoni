@@ -1,0 +1,1 @@
+linha 7: atribuição a 'estreito': esperado int, veio double

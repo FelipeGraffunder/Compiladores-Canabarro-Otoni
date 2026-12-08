@@ -1,0 +1,8 @@
+int base = 3;
+bool ativo = true;
+
+void main() {
+    int resultado = base * 2;
+    print(resultado);
+    return;
+}

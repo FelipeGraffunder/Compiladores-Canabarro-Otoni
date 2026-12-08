@@ -1,0 +1,12 @@
+double soma(double a, double b) { return a + b; }
+void mostra(string s) { print(s); }
+double valido = soma(1, 2);
+double aridade = soma(1);
+double tipo = soma("x", 2) + 1;
+int procedimento = mostra("x") + 1;
+int n = 1;
+int naoFuncao = n(2);
+mostra(1);
+read(1 + 2);
+read(true);
+print();

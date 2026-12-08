@@ -1,0 +1,2 @@
+linha 3: f -> f@1 (VAR, nível 0)
+linha 2: 'f' já declarado neste escopo (linha 1)
